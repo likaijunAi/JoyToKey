@@ -1,0 +1,44 @@
+# ===== 构建产物 =====
+build/
+build-debug/
+cmake-build-debug/
+cmake-build-*/
+out/
+
+# ===== Visual Studio / MSVC 中间产物 =====
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.tlog
+*.log
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+Debug/
+Release/
+x64/
+
+# ===== Qt 安装/部署临时日志 =====
+aqtinstall.log
+
+# ===== CLion / JetBrains =====
+.idea/
+*.iml
+
+# ===== AI 工作区数据（非源码，不入库） =====
+.workbuddy/
+
+# ===== 运行时生成的玩家配置 =====
+# 程序运行时在 exe 同级的 profiles/ 下生成 *.json，非源码
+profiles/
+
+# ===== 系统文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store
