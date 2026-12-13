@@ -4,6 +4,7 @@ build-debug/
 cmake-build-debug/
 cmake-build-*/
 out/
+installer/
 
 # ===== Visual Studio / MSVC 中间产物 =====
 *.obj

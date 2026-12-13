@@ -63,6 +63,20 @@ build.bat
 
 产物：`build/Release/JoyToKey.exe` 或 `build-debug/Debug/JoyToKey.exe`，Qt 运行库已随 exe 部署，可直接双击运行。
 
+## 安装包（Inno Setup）
+
+发布用的安装版（带安装向导、开始菜单/桌面快捷方式、控制面板卸载）由 `installer/JoyToKey.iss` 生成：
+
+1. 先用上面任一方式构建 **Release**（确保 `build/Release/JoyToKey.exe` 是最新代码，Debug 产物不能用于发布）。
+2. 安装 [Inno Setup 6](https://jrsoftware.org/isinfo.php)（若尚未安装）。
+3. 双击运行 `installer/build-installer.bat`，或用 ISCC 编译：
+   ```bat
+   ISCC.exe installer\JoyToKey.iss
+   ```
+4. 输出：`release/JoyToKey-v0.1.0-win-x64-setup.exe`（默认装到 `Program Files\JoyToKey`，安装过程需管理员权限）。
+
+> 安装包内含简体中文/英文安装界面；`installer/ChineseSimplified.isl` 为官方语言包，随仓库提供以便开箱即用。每次升级版本记得同步更新 `JoyToKey.iss` 顶部的 `AppVersion` 默认值与 `app.rc` 的版本号。
+
 ## 使用
 
 1. 首次启动选/新建配置，默认配置已给左摇杆方向预设 WASD。
