@@ -28,9 +28,7 @@
 
 ---
 
-## 📸 界面预览
-
-*(在此处插入你的项目截图，例如：主界面绑定过程、托盘图标效果)*
+## 📸 界面预览 
 
 ---
 
@@ -99,6 +97,7 @@ cmake --build --preset default
 mkdir build && cd build
 cmake .. -G "Visual Studio 17 2022" -A x64
 cmake --build . --config Release
+``
 
 ## ❓ 常见问题 (FAQ)
 Q: 为什么必须用管理员权限运行？
