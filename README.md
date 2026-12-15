@@ -35,7 +35,7 @@
 ## 🚀 快速开始
 
 ### 1. 下载与运行
-前往 [Releases 页面](https://github.com/likaijunAi/JoyToKey/releases) 下载最新的 `JoyToKey-x64.zip`。
+前往 [Releases 页面](https://github.com/likaijunAi/JoyToKey/releases) 下载最新的 `JoyToKey-v0.1.0-win-x64-setup.exe`。
 *   ⚠️ **重要提示**：由于需要模拟全局键鼠输入以绕过 Windows UIPI 保护，**必须以管理员身份运行**。
 
 ### 2. 基础使用
@@ -100,12 +100,12 @@ cmake --build . --config Release
 ``` 
 
 ## ❓ 常见问题 (FAQ)
-Q: 为什么必须用管理员权限运行？
-A: Windows 的 UIPI (User Interface Privilege Isolation) 机制阻止低权限进程向高权限窗口（如任务管理器、某些反作弊游戏）发送键鼠消息。SendInput 需要提升权限才能全局生效。
-Q: 支持 PS4/PS5 手柄吗？
-A: 目前仅原生支持 XInput 协议的手柄（如 Xbox One/Series 手柄）。如果你使用 PS 手柄，建议配合 DS4Windows 等工具将其模拟为 XInput 设备后使用。
-Q: 映射有延迟吗？
-A: 程序内部采用 125Hz (8ms) 的高频轮询，配合 Qt 的信号槽机制，日常使用中几乎感觉不到延迟。
+- Q: 为什么必须用管理员权限运行？
+- A: Windows 的 UIPI (User Interface Privilege Isolation) 机制阻止低权限进程向高权限窗口（如任务管理器、某些反作弊游戏）发送键鼠消息。SendInput 需要提升权限才能全局生效。
+- Q: 支持 PS4/PS5 手柄吗？
+- A: 目前仅原生支持 XInput 协议的手柄（如 Xbox One/Series 手柄）。如果你使用 PS 手柄，建议配合 DS4Windows 等工具将其模拟为 XInput 设备后使用。
+- Q: 映射有延迟吗？
+- A: 程序内部采用 125Hz (8ms) 的高频轮询，配合 Qt 的信号槽机制，日常使用中几乎感觉不到延迟。
 
 ## 🤝 贡献指南
 - 欢迎提交 Issue 和 Pull Request！
