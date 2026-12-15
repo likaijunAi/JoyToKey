@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)]()
 [![Build](https://img.shields.io/badge/build-CMake-green)]()
 [![Qt Version](https://img.shields.io/badge/Qt-6.8.3-41CD52)]()
@@ -28,7 +28,9 @@
 
 ---
 
-## 📸 界面预览 
+## 📸 界面预览
+
+![JoyToKey 主界面](ScreenShot_1.png)
 
 ---
 
@@ -49,7 +51,7 @@
 
 ### 3. 从原版迁移
 如果你之前使用过原版 JoyToKey：
-1.  点击菜单栏的 **“文件” -> “导入 JoyToKey 配置”**。
+1.  点击配置区右侧的 **“导入 JoyToKey...”** 按钮。
 2.  选择原有的 `.cfg` 文件。
 3.  程序会自动解析并转换为新格式，你可以直接保存为新 Profile。
 
@@ -89,9 +91,9 @@
 git clone https://github.com/likaijunAi/JoyToKey.git
 cd JoyToKey
 
-# 使用 CMake Presets 构建 (推荐)
-cmake --preset default
-cmake --build --preset default
+# 使用 CMake Presets 构建 (推荐，Release)
+cmake --preset msvc-release
+cmake --build --preset msvc-release
 
 # 或者手动构建
 mkdir build && cd build
